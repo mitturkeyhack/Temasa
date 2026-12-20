@@ -66,7 +66,7 @@ dependencies {
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs_nio:2.1.5")
 
     // YouTube motoru (arama, video bağlantıları, öneriler, yorumlar)
-    implementation("com.github.TeamNewPipe:NewPipeExtractor:v0.27.1")
+    implementation("com.github.TeamNewPipe:NewPipeExtractor:v0.27.2")
     implementation("com.squareup.okhttp3:okhttp:5.5.1")
 
     // Oynatıcı: arka plan, bildirim, kilit ekranı
